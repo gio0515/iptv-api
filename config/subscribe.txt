@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 https://iptv.820150.xyz/tvbox/海量直播聚合接口.json
 https://migu.820150.xyz/
-
+https://live.zbds.top/tv/iptv4.m3u
 
 
 [WHITELIST]
